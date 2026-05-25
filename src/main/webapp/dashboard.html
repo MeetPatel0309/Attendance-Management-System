@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <!--<h2>Attendance Dashboard</h2>-->
+    <h2><i class="fa-solid fa-calendar-check"></i> Attendance Dashboard</h2>
+    <a href="login.html" class="logout-btn">Logout</a>
+</div>
+
+<div class="dashboard-container" id="dashboard">
+
+    <div class="card admin-card">
+        <h3><i class="fa-solid fa-user-plus"></i>Add Student</h3>
+        <p>Add new student records</p>
+        <a href="addStudent">Go</a>
+    </div>
+
+    <div class="card admin-card">
+        <h3><i class="fa-solid fa-clipboard-check"></i>Mark Attendance</h3>
+        <p>Mark daily attendance</p>
+        <a href="markAttendance">Go</a>
+    </div>
+
+    <div class="card">
+        <h3><i class="fa-solid fa-chart-line"></i>View Attendance</h3>
+        <p>Check attendance records</p>
+        <a href="viewAttendance">Go</a>
+    </div>
+
+    <div class="card admin-card">
+        <h3><i class="fa-solid fa-trash"></i>Delete Student</h3>
+        <p>Remove student data</p>
+        <a href="deleteStudent">Go</a>
+    </div>
+    
+    <div class="card admin-card">
+    <h3><i class="fa-solid fa-pen"></i>Update Attendance</h3>
+    <p>Modify existing attendance</p>
+    <a href="updateAttendance">Go</a>
+    </div>
+    
+    <div class="card admin-card">
+    <h3><i class="fa-solid fa-file-lines"></i>Attendance Report</h3>
+    <p>View student attendance percentage</p>
+    <a href="reportAttendance">Go</a>
+    </div>
+
+</div>
+
+<!--    <script>
+    const params = new URLSearchParams(window.location.search);
+    const role = params.get("role");
+
+    if (role === "student") {
+
+        // Hide all admin cards
+        document.querySelectorAll(".admin-card").forEach(card => {
+            card.style.display = "none";
+        });
+    }
+</script>-->
+<script>
+const role = new URLSearchParams(window.location.search).get("role");
+
+if (role === "student") {
+
+    // hide all cards except view attendance
+    document.querySelectorAll(".admin-card").forEach(c => c.style.display = "none");
+
+    // add class to center single card
+    document.getElementById("dashboard").classList.add("single-card");
+}
+</script>
+</body>
+</html>

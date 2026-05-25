@@ -1,0 +1,458 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #5f72bd, #9b23ea);
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.navbar h2 {
+    font-weight: 600;
+}
+
+.logout-btn {
+    background: #ff4d4d;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #cc0000;
+}
+
+/* DASHBOARD */
+.dashboard-container {
+    width: 75%;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.card a,
+button {
+    padding: 10px 22px;
+    border-radius: 25px;
+    background: linear-gradient(to right, #4facfe, #00c6ff);
+    color: white;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card a:hover,
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* FORM / BOX */
+.auth-container,
+.attendance-box {
+    width: 60%;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.95);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+
+    text-align: center;
+}
+
+.attendance-box form {
+    margin-bottom: 8px;
+}
+
+/* INPUTS */
+.auth-container input,
+.auth-container select,
+.attendance-box input {
+    width: 90%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+.auth-container input:focus,
+.attendance-box input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 5px rgba(79,172,254,0.5);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: linear-gradient(to right, #4facfe, #00c6ff);
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tr:hover {
+    background: #eef4ff;
+}
+
+/* COLUMN WIDTH */
+td:first-child { width: 10%; }
+td:nth-child(2) { width: 30%; }
+
+/* RADIO */
+input[type="radio"] {
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+/* BUTTON TYPES */
+.submit-btn {
+    margin-top: 20px;
+    background: #28a745;
+    border-radius: 25px;
+}
+
+.submit-btn:hover {
+    background: #1e7e34;
+}
+
+.back-btn {
+    background: #343a40;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background: #000;
+}
+
+.back-btn {
+    background: #333;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-group {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.pdf-btn {
+    background: #ff9800;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+.pdf-btn:hover {
+    background: #e68900;
+}
+
+/* BUTTON GROUP */
+.btn-group {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* FORM FILTER */
+form {
+    margin-bottom: 20px;
+}
+
+form input[type="date"] {
+    padding: 10px;
+    border-radius: 6px;
+}
+
+form button {
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .dashboard-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .attendance-box,
+    .auth-container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.page-title {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* Default navbar (for servlets - unchanged) */
+.navbar {
+    background: rgba(0,0,0,0.8);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between; /* keep original */
+    align-items: center;
+}
+
+/* ONLY for login page */
+.login-navbar {
+    justify-content: center;  /* center title */
+}
+
+/* FORM GROUP (label ऊपर, input नीचे) */
+.form-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+/* LABEL */
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* INPUT + SELECT */
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* FOCUS EFFECT */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #4facfe;
+    box-shadow: 0 0 5px rgba(79,172,254,0.5);
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    margin-top: 10px;
+    padding: 10px 25px;
+    background: linear-gradient(to right, #4facfe, #00c6ff);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: scale(1.05);
+}
+
+/* FORM GROUP */
+.form-group {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+/* LABEL */
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* INPUT */
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* FOCUS EFFECT */
+.form-group input:focus {
+    outline: none;
+    border-color: #4facfe;
+    box-shadow: 0 0 5px rgba(79,172,254,0.5);
+}
+
+.green {
+    color: green;
+    font-weight: bold;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}
+
+/*form {
+    margin-bottom: 15px;
+}
+
+form input, form button {
+    padding: 8px;
+    margin-right: 10px;
+}*/
+
+.btn-center {
+    text-align: center;   /* ✅ centers button */
+    margin-top: 5px;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    border-radius: 20px;
+    background: #1da1f2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ✅ WHEN ONLY ONE CARD (STUDENT VIEW) */
+.dashboard-container.single-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* make card slightly bigger for better look */
+.dashboard-container.single-card .card {
+    width: 350px;
+}
+
+/* Fix button overlapping */
+.btn-center {
+    margin-top: 25px;   /* space from table */
+    text-align: center;
+}
+
+.card i {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #4facfe;
+}
+
+.navbar i {
+    margin-right: 8px;
+}
+
+label i {
+    margin-right: 6px;
+    color: #4facfe;
+}
+
+.pdf-btn i {
+    margin-right: 6px;
+}
+
+.pdf-btn:hover {
+    background: #c62828;
+}
+
+.back-btn i {
+    margin-right: 6px;
+}
+
+button i {
+    margin-right: 6px;
+}
+
+.back-btn i,
+.submit-btn i {
+    margin-right: 6px;
+}
+
+.navbar h2 i {
+    margin-right: 8px;
+}
